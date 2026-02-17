@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #FF4D6D;
+  --primary-light: #FFE4E9;
+  --primary-bg: #FFF0F3;
+  --bg-gray: #F5F5F5;
+  --text-dark: #333333;
+  --text-gray: #666666;
+  --text-light: #999999;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--bg-gray);
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}

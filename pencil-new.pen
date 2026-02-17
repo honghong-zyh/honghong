@@ -1,0 +1,2127 @@
+{
+  "version": "2.8",
+  "children": [
+    {
+      "type": "frame",
+      "id": "bi8Au",
+      "x": 0,
+      "y": 0,
+      "name": "Frame",
+      "clip": true,
+      "width": 800,
+      "height": 600,
+      "fill": "#FFFFFF",
+      "layout": "none"
+    },
+    {
+      "type": "frame",
+      "id": "QqYGr",
+      "x": 0,
+      "y": 0,
+      "name": "FastMoss Dashboard",
+      "width": 1440,
+      "height": 900,
+      "fill": "#F5F5F5",
+      "children": [
+        {
+          "type": "frame",
+          "id": "Juo72",
+          "name": "Sidebar",
+          "width": 220,
+          "height": "fill_container",
+          "fill": "#FFF0F3",
+          "layout": "vertical",
+          "padding": [
+            16,
+            12
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "geHkt",
+              "name": "logoArea",
+              "width": "fill_container",
+              "height": 48,
+              "gap": 8,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "y8NvV",
+                  "name": "logoText",
+                  "fill": "#FF4D6D",
+                  "content": "FastMoss",
+                  "fontFamily": "Inter",
+                  "fontSize": 20,
+                  "fontWeight": "700"
+                },
+                {
+                  "type": "text",
+                  "id": "KLAsI",
+                  "name": "logoTag",
+                  "fill": "#FFFFFF",
+                  "content": "NEW",
+                  "fontFamily": "Inter",
+                  "fontSize": 10,
+                  "fontWeight": "600"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "ijv10",
+              "name": "countrySelector",
+              "width": "fill_container",
+              "height": 36,
+              "fill": "#FFFFFF",
+              "cornerRadius": 8,
+              "padding": [
+                0,
+                12
+              ],
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "fPgDE",
+                  "name": "countryText",
+                  "fill": "#333333",
+                  "content": "🇺🇸 美国",
+                  "fontFamily": "Inter",
+                  "fontSize": 14,
+                  "fontWeight": "normal"
+                },
+                {
+                  "type": "icon_font",
+                  "id": "GaU55",
+                  "name": "countryIcon",
+                  "width": 16,
+                  "height": 16,
+                  "iconFontName": "chevron-down",
+                  "iconFontFamily": "lucide",
+                  "fill": "#666666"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "ci07F",
+              "name": "menuGroup1",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 4,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "dXroE",
+                  "name": "workbenchItem",
+                  "width": "fill_container",
+                  "height": 40,
+                  "fill": "#FFE4E9",
+                  "cornerRadius": 8,
+                  "gap": 12,
+                  "padding": [
+                    0,
+                    12
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "iOfMD",
+                      "name": "workbenchIcon",
+                      "width": 18,
+                      "height": 18,
+                      "iconFontName": "layout-dashboard",
+                      "iconFontFamily": "lucide",
+                      "fill": "#FF4D6D"
+                    },
+                    {
+                      "type": "text",
+                      "id": "nk2e5",
+                      "name": "workbenchText",
+                      "fill": "#FF4D6D",
+                      "content": "工作台",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "aA6r0",
+                  "name": "categoryItem",
+                  "width": "fill_container",
+                  "height": 40,
+                  "gap": 12,
+                  "padding": [
+                    0,
+                    12
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "Lz8qp",
+                      "name": "categoryIcon",
+                      "width": 18,
+                      "height": 18,
+                      "iconFontName": "pie-chart",
+                      "iconFontFamily": "lucide",
+                      "fill": "#666666"
+                    },
+                    {
+                      "type": "text",
+                      "id": "UYD1i",
+                      "name": "categoryText",
+                      "fill": "#666666",
+                      "content": "品类大盘",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "ORBzV",
+                      "name": "categoryTag",
+                      "fill": "#FFFFFF",
+                      "content": "NEW",
+                      "fontFamily": "Inter",
+                      "fontSize": 9,
+                      "fontWeight": "600"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "VqiEa",
+                  "name": "productItem",
+                  "width": "fill_container",
+                  "height": 40,
+                  "fill": "#FF4D6D",
+                  "cornerRadius": 8,
+                  "gap": 12,
+                  "padding": [
+                    0,
+                    12
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "VWN4P",
+                      "name": "productIcon",
+                      "width": 18,
+                      "height": 18,
+                      "iconFontName": "shopping-bag",
+                      "iconFontFamily": "lucide",
+                      "fill": "#FFFFFF"
+                    },
+                    {
+                      "type": "text",
+                      "id": "Qzbs4",
+                      "name": "productText",
+                      "fill": "#FFFFFF",
+                      "content": "商品",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "icon_font",
+                      "id": "VxCoZ",
+                      "name": "productArrow",
+                      "width": 16,
+                      "height": 16,
+                      "iconFontName": "chevron-down",
+                      "iconFontFamily": "lucide",
+                      "fill": "#FFFFFF"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "GKj9z",
+                  "name": "subMenu1",
+                  "width": "fill_container",
+                  "height": 36,
+                  "padding": [
+                    0,
+                    42
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "OU1Yw",
+                      "name": "subText1",
+                      "fill": "#666666",
+                      "content": "商品搜索",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ZcuKL",
+                  "name": "salesItem",
+                  "width": "fill_container",
+                  "height": 36,
+                  "padding": [
+                    0,
+                    42
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "eRQbp",
+                      "name": "salesText",
+                      "fill": "#666666",
+                      "content": "销量榜",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ZohHP",
+                  "name": "newItem",
+                  "width": "fill_container",
+                  "height": 36,
+                  "padding": [
+                    0,
+                    42
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "OsnJI",
+                      "name": "newText",
+                      "fill": "#666666",
+                      "content": "新品榜",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "SanBr",
+                  "name": "fullServiceItem",
+                  "width": "fill_container",
+                  "height": 36,
+                  "padding": [
+                    0,
+                    42
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "ZihOH",
+                      "name": "fullServiceText",
+                      "fill": "#666666",
+                      "content": "全托管商品榜",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "wnusn",
+                  "name": "hotItem",
+                  "width": "fill_container",
+                  "height": 36,
+                  "padding": [
+                    0,
+                    42
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "9nUrG",
+                      "name": "hotText",
+                      "fill": "#666666",
+                      "content": "热推榜",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "w9Gtw",
+                  "name": "videoItem",
+                  "width": "fill_container",
+                  "height": 36,
+                  "padding": [
+                    0,
+                    42
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "CgRqR",
+                      "name": "videoText",
+                      "fill": "#666666",
+                      "content": "视频商品榜",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "Wggoy",
+          "name": "Main Content",
+          "width": "fill_container",
+          "height": "fill_container",
+          "fill": "#F5F5F5",
+          "layout": "vertical",
+          "children": [
+            {
+              "type": "frame",
+              "id": "LlfxO",
+              "name": "Header",
+              "width": "fill_container",
+              "height": 56,
+              "fill": "#FFFFFF",
+              "padding": [
+                0,
+                20
+              ],
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "2Fvls",
+                  "name": "searchArea",
+                  "width": 320,
+                  "height": 36,
+                  "fill": "#F5F5F5",
+                  "cornerRadius": 18,
+                  "gap": 8,
+                  "padding": [
+                    0,
+                    16
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "DfhHk",
+                      "name": "searchIcon",
+                      "width": 16,
+                      "height": 16,
+                      "iconFontName": "search",
+                      "iconFontFamily": "lucide",
+                      "fill": "#999999"
+                    },
+                    {
+                      "type": "text",
+                      "id": "6vY5B",
+                      "name": "searchText",
+                      "fill": "#999999",
+                      "content": "输入要搜索的内容",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "F5b2E",
+                  "name": "rightArea",
+                  "gap": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "cQRLS",
+                      "name": "miniIcon",
+                      "width": 18,
+                      "height": 18,
+                      "iconFontName": "layout-grid",
+                      "iconFontFamily": "lucide",
+                      "fill": "#666666"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "OYTmf",
+                      "name": "upgradeBtn",
+                      "height": 32,
+                      "fill": "#FF4D6D",
+                      "cornerRadius": 16,
+                      "padding": [
+                        0,
+                        16
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "wbw0b",
+                          "name": "upgradeText",
+                          "fill": "#FFFFFF",
+                          "content": "升级会员",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "500"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "PCQzO",
+                      "name": "userArea",
+                      "gap": 8,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "I3HV3",
+                          "name": "userText",
+                          "fill": "#333333",
+                          "content": "FM1151912",
+                          "fontFamily": "Inter",
+                          "fontSize": 14,
+                          "fontWeight": "normal"
+                        },
+                        {
+                          "type": "text",
+                          "id": "dbllp",
+                          "name": "userTag",
+                          "fill": "#FF4D6D",
+                          "content": "已到期",
+                          "fontFamily": "Inter",
+                          "fontSize": 11,
+                          "fontWeight": "normal"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "id": "QUUlb",
+                      "name": "langText",
+                      "fill": "#333333",
+                      "content": "中文 ▼",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "pTbA5",
+              "name": "Banner",
+              "width": "fill_container",
+              "height": 48,
+              "fill": "linear-gradient(90deg, #FF6B9D 0%, #FF8E53 100%)",
+              "padding": [
+                0,
+                20
+              ],
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "e5tRh",
+                  "name": "bannerLeft",
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "83O4h",
+                      "name": "bannerBadge",
+                      "fill": "#FFFFFF",
+                      "content": "AI 时代!",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "5Y3P7",
+                      "name": "bannerBtn",
+                      "height": 28,
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 14,
+                      "padding": [
+                        0,
+                        16
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "MjIDw",
+                          "name": "bannerBtnText",
+                          "fill": "#FF6B9D",
+                          "content": "立即体验",
+                          "fontFamily": "Inter",
+                          "fontSize": 12,
+                          "fontWeight": "600"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "89Vfr",
+                  "name": "bannerCenter",
+                  "gap": 8,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "szCX9",
+                      "name": "bannerLogo",
+                      "fill": "#FFFFFF",
+                      "content": "FastMoss",
+                      "fontFamily": "Inter",
+                      "fontSize": 16,
+                      "fontWeight": "700"
+                    },
+                    {
+                      "type": "text",
+                      "id": "BpFSY",
+                      "name": "bannerTitle",
+                      "fill": "#FFFFFF",
+                      "content": "FastMoss AI Agent 智能决策系统",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "NbwvD",
+                  "name": "bannerRight",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "PIb9a",
+                      "name": "bannerDesc",
+                      "fill": "#FFFFFF",
+                      "content": "帮你搞定选品、爆款素材和投放策略，立刻拿到可执行的增长方案",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "nwACq",
+              "name": "Scroll Content",
+              "width": "fill_container",
+              "height": "fill_container",
+              "layout": "vertical",
+              "gap": 16,
+              "padding": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "qkbU9",
+                  "name": "Breadcrumb",
+                  "width": "fill_container",
+                  "height": 32,
+                  "gap": 8,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "A04Bw",
+                      "name": "bcItem1",
+                      "fill": "#666666",
+                      "content": "商品搜索",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "B3ctm",
+                      "name": "bcSep",
+                      "fill": "#999999",
+                      "content": ">",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "normal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "PIXYu",
+                      "name": "bcItem2",
+                      "fill": "#333333",
+                      "content": "商品详情",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "qBiq6",
+                  "name": "Product Card",
+                  "width": "fill_container",
+                  "height": 280,
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 12,
+                  "gap": 24,
+                  "padding": 24,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "Ai9MF",
+                      "name": "productImageSection",
+                      "width": 200,
+                      "height": "fill_container",
+                      "layout": "vertical",
+                      "gap": 12,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "pt2YV",
+                          "name": "mainImage",
+                          "width": 180,
+                          "height": 180,
+                          "fill": "#6B46C1",
+                          "cornerRadius": 8
+                        },
+                        {
+                          "type": "frame",
+                          "id": "lXDon",
+                          "name": "thumbnailRow",
+                          "width": "fill_container",
+                          "gap": 8,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "5x8HV",
+                              "name": "thumb1",
+                              "width": 48,
+                              "height": 48,
+                              "fill": "#6B46C1",
+                              "cornerRadius": 4
+                            },
+                            {
+                              "type": "frame",
+                              "id": "Qdh40",
+                              "name": "thumb2",
+                              "width": 48,
+                              "height": 48,
+                              "fill": "#4C1D95",
+                              "cornerRadius": 4
+                            },
+                            {
+                              "type": "frame",
+                              "id": "B1Uzn",
+                              "name": "thumb3",
+                              "width": 48,
+                              "height": 48,
+                              "fill": "#3730A3",
+                              "cornerRadius": 4
+                            },
+                            {
+                              "type": "icon_font",
+                              "id": "DJTt3",
+                              "name": "thumbArrow",
+                              "width": 20,
+                              "height": 20,
+                              "iconFontName": "chevron-right",
+                              "iconFontFamily": "lucide",
+                              "fill": "#999999"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "kaU98",
+                      "name": "productInfoSection",
+                      "width": "fill_container",
+                      "height": "fill_container",
+                      "layout": "vertical",
+                      "gap": 12,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "OC3X3",
+                          "name": "productTitle",
+                          "fill": "#333333",
+                          "content": "DRDENT Purple Teeth Whitening Strips - 7/21 Whitening Sessions - Safe for Enamel - Non Sensitive Teeth Whitening - Peroxide-Free",
+                          "lineHeight": 1.4,
+                          "fontFamily": "Inter",
+                          "fontSize": 16,
+                          "fontWeight": "600"
+                        },
+                        {
+                          "type": "frame",
+                          "id": "tFEgF",
+                          "name": "tagRow",
+                          "width": "fill_container",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "Ap2VP",
+                              "name": "categoryTag",
+                              "fill": "#666666",
+                              "content": "美妆个护 / 鼻子口腔护理 / 牙齿美白",
+                              "fontFamily": "Inter",
+                              "fontSize": 12,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "nZ8WV",
+                              "name": "skuTag",
+                              "height": 20,
+                              "fill": "#FFF0F3",
+                              "cornerRadius": 10,
+                              "padding": [
+                                0,
+                                8
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "A8Xve",
+                                  "name": "skuText",
+                                  "fill": "#FF4D6D",
+                                  "content": "SKU库存",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 11,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "zm0gt",
+                              "name": "aiTag",
+                              "height": 20,
+                              "fill": "#E0F2FE",
+                              "cornerRadius": 10,
+                              "padding": [
+                                0,
+                                8
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "Rbzr1",
+                                  "name": "aiText",
+                                  "fill": "#0284C7",
+                                  "content": "AI榜单优化",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 11,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "4f8a9",
+                          "name": "ratingRow",
+                          "width": "fill_container",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "wDpuA",
+                              "name": "starRow",
+                              "gap": 2,
+                              "children": [
+                                {
+                                  "type": "icon_font",
+                                  "id": "SyQSX",
+                                  "name": "star1",
+                                  "width": 16,
+                                  "height": 16,
+                                  "iconFontName": "star",
+                                  "iconFontFamily": "lucide",
+                                  "fill": "#FBBF24"
+                                },
+                                {
+                                  "type": "icon_font",
+                                  "id": "3qR9I",
+                                  "name": "star2",
+                                  "width": 16,
+                                  "height": 16,
+                                  "iconFontName": "star",
+                                  "iconFontFamily": "lucide",
+                                  "fill": "#FBBF24"
+                                },
+                                {
+                                  "type": "icon_font",
+                                  "id": "YydeC",
+                                  "name": "star3",
+                                  "width": 16,
+                                  "height": 16,
+                                  "iconFontName": "star",
+                                  "iconFontFamily": "lucide",
+                                  "fill": "#FBBF24"
+                                },
+                                {
+                                  "type": "icon_font",
+                                  "id": "ybaEM",
+                                  "name": "star4",
+                                  "width": 16,
+                                  "height": 16,
+                                  "iconFontName": "star",
+                                  "iconFontFamily": "lucide",
+                                  "fill": "#FBBF24"
+                                },
+                                {
+                                  "type": "icon_font",
+                                  "id": "F1mfp",
+                                  "name": "star5",
+                                  "width": 16,
+                                  "height": 16,
+                                  "iconFontName": "star",
+                                  "iconFontFamily": "lucide",
+                                  "fill": "#D1D5DB"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "FP1j7",
+                              "name": "ratingText",
+                              "fill": "#666666",
+                              "content": "4.1 / 5",
+                              "fontFamily": "Inter",
+                              "fontSize": 13,
+                              "fontWeight": "normal"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "OSy40",
+                              "name": "reviewTag",
+                              "height": 22,
+                              "fill": "#FFFBEB",
+                              "cornerRadius": 11,
+                              "padding": [
+                                0,
+                                10
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "4KukP",
+                                  "name": "reviewText",
+                                  "fill": "#F59E0B",
+                                  "content": "评论数: 1.56万",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 12,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "FkVG6",
+                          "name": "metricsGrid",
+                          "width": "fill_container",
+                          "gap": 50,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "PdXxJ",
+                              "name": "col1",
+                              "layout": "vertical",
+                              "gap": 4,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "fRac6",
+                                  "name": "num1",
+                                  "fill": "#FF4D6D",
+                                  "content": "1",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 24,
+                                  "fontWeight": "700"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "3k0O0",
+                                  "name": "label1",
+                                  "fill": "#FF4D6D",
+                                  "content": "美国销量榜 >",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 12,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "m2JX2",
+                              "name": "col2",
+                              "layout": "vertical",
+                              "gap": 4,
+                              "children": [
+                                {
+                                  "type": "icon_font",
+                                  "id": "rxJ0H",
+                                  "name": "trophyIcon",
+                                  "width": 20,
+                                  "height": 20,
+                                  "iconFontName": "trophy",
+                                  "iconFontFamily": "lucide",
+                                  "fill": "#F59E0B"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "m5gwQ",
+                                  "name": "num2",
+                                  "fill": "#333333",
+                                  "content": "1",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 24,
+                                  "fontWeight": "700"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "Msq1a",
+                                  "name": "label2",
+                                  "fill": "#666666",
+                                  "content": "美妆个护 销量榜 >",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 12,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "2fhXL",
+                              "name": "col3",
+                              "layout": "vertical",
+                              "gap": 4,
+                              "children": [
+                                {
+                                  "type": "icon_font",
+                                  "id": "6A7RL",
+                                  "name": "fireIcon",
+                                  "width": 20,
+                                  "height": 20,
+                                  "iconFontName": "flame",
+                                  "iconFontFamily": "lucide",
+                                  "fill": "#FF4D6D"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "NTjMK",
+                                  "name": "num3",
+                                  "fill": "#333333",
+                                  "content": "100",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 24,
+                                  "fontWeight": "700"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "F4NWu",
+                                  "name": "label3",
+                                  "fill": "#666666",
+                                  "content": "商品热度指数",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 12,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "9UqNK",
+                              "name": "col4",
+                              "layout": "vertical",
+                              "gap": 4,
+                              "children": [
+                                {
+                                  "type": "icon_font",
+                                  "id": "HPDb2",
+                                  "name": "usersIcon",
+                                  "width": 20,
+                                  "height": 20,
+                                  "iconFontName": "users",
+                                  "iconFontFamily": "lucide",
+                                  "fill": "#FF4D6D"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "Wbi4Q",
+                                  "name": "num4",
+                                  "fill": "#333333",
+                                  "content": "100",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 24,
+                                  "fontWeight": "700"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "J2BWu",
+                                  "name": "label4",
+                                  "fill": "#666666",
+                                  "content": "人气指数",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 12,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "DRUeF",
+                          "name": "salesDataRow",
+                          "width": "fill_container",
+                          "gap": 40,
+                          "justifyContent": "center",
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "tPmQ5",
+                              "name": "salesCol1",
+                              "layout": "vertical",
+                              "gap": 4,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "KBbVt",
+                                  "name": "salesNum1",
+                                  "fill": "#333333",
+                                  "content": "31.06万",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 20,
+                                  "fontWeight": "600"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "xKHmv",
+                                  "name": "salesLabel1",
+                                  "fill": "#666666",
+                                  "content": "总销量",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 12,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "gqaXW",
+                              "name": "salesCol2",
+                              "layout": "vertical",
+                              "gap": 4,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "GRxRP",
+                                  "name": "salesNum2",
+                                  "fill": "#333333",
+                                  "content": "$620.28万",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 20,
+                                  "fontWeight": "600"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "0aFTw",
+                                  "name": "salesLabel2",
+                                  "fill": "#666666",
+                                  "content": "总GMV",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 12,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "MzIfi",
+                              "name": "salesCol3",
+                              "layout": "vertical",
+                              "gap": 4,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "oeHfm",
+                                  "name": "salesNum3",
+                                  "fill": "#333333",
+                                  "content": "3402",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 20,
+                                  "fontWeight": "600"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "9e1Rs",
+                                  "name": "salesLabel3",
+                                  "fill": "#666666",
+                                  "content": "带货达人数",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 12,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "6N0l7",
+                              "name": "salesCol4",
+                              "layout": "vertical",
+                              "gap": 4,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "UDKPv",
+                                  "name": "salesNum4",
+                                  "fill": "#333333",
+                                  "content": "885",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 20,
+                                  "fontWeight": "600"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "cGFXW",
+                                  "name": "salesLabel4",
+                                  "fill": "#666666",
+                                  "content": "视频数量",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 12,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "5W4S8",
+                          "name": "bottomInfoRow",
+                          "width": "fill_container",
+                          "justifyContent": "space_between",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "zZIYF",
+                              "name": "leftInfo",
+                              "gap": 24,
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "3Jf2l",
+                                  "name": "dateInfo",
+                                  "fill": "#999999",
+                                  "content": "预估上架日期: 2025-11-10 (GMT-5)",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 12,
+                                  "fontWeight": "normal"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "68Vhb",
+                                  "name": "stockInfo",
+                                  "fill": "#999999",
+                                  "content": "库存: 2万+",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 12,
+                                  "fontWeight": "normal"
+                                },
+                                {
+                                  "type": "frame",
+                                  "id": "SJ8H8",
+                                  "name": "priceRow",
+                                  "gap": 8,
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "text",
+                                      "id": "QrrEA",
+                                      "name": "priceLabel",
+                                      "fill": "#999999",
+                                      "content": "价格:",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 12,
+                                      "fontWeight": "normal"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "dYihL",
+                                      "name": "priceValue",
+                                      "fill": "#333333",
+                                      "content": "$15.99",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 14,
+                                      "fontWeight": "600"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "lGL5R",
+                                      "name": "originalPrice",
+                                      "fill": "#999999",
+                                      "content": "$22.99",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 12,
+                                      "fontWeight": "normal"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "cFW8z",
+                                      "name": "commission",
+                                      "fill": "#999999",
+                                      "content": "佣金率: 15%",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 12,
+                                      "fontWeight": "normal"
+                                    }
+                                  ]
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "MDVSg",
+                              "name": "rightInfo",
+                              "gap": 16,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "521HT",
+                                  "name": "storeInfo",
+                                  "gap": 6,
+                                  "alignItems": "center",
+                                  "children": [
+                                    {
+                                      "type": "frame",
+                                      "id": "SmawN",
+                                      "name": "storeAvatar",
+                                      "width": 24,
+                                      "height": 24,
+                                      "fill": "#1F2937",
+                                      "cornerRadius": 12
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "QI7HE",
+                                      "name": "storeName",
+                                      "fill": "#333333",
+                                      "content": "DR DENT",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 12,
+                                      "fontWeight": "500"
+                                    },
+                                    {
+                                      "type": "text",
+                                      "id": "AzDjv",
+                                      "name": "storeTag",
+                                      "fill": "#999999",
+                                      "content": "美妆个护",
+                                      "fontFamily": "Inter",
+                                      "fontSize": 11,
+                                      "fontWeight": "normal"
+                                    }
+                                  ]
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "0lp2p",
+                  "name": "Data Section",
+                  "width": "fill_container",
+                  "height": "fill_container",
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 12,
+                  "layout": "vertical",
+                  "gap": 16,
+                  "padding": [
+                    20,
+                    24
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "IYVJ8",
+                      "name": "dataTitle",
+                      "fill": "#333333",
+                      "content": "数据总览",
+                      "fontFamily": "Inter",
+                      "fontSize": 18,
+                      "fontWeight": "600"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "K9ZwF",
+                      "name": "tabsRow",
+                      "width": "fill_container",
+                      "height": 40,
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "TyJbY",
+                          "name": "tabActive",
+                          "height": 40,
+                          "padding": [
+                            0,
+                            20
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "jhi5H",
+                              "name": "tabActiveText",
+                              "fill": "#FF4D6D",
+                              "content": "数据总览",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "600"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "EKIYu",
+                          "name": "tab2",
+                          "height": 40,
+                          "padding": [
+                            0,
+                            20
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "gOL8F",
+                              "name": "tab2Text",
+                              "fill": "#666666",
+                              "content": "商品关联视频",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "qbAGe",
+                          "name": "tab3",
+                          "height": 40,
+                          "padding": [
+                            0,
+                            20
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "JRQxF",
+                              "name": "tab3Text",
+                              "fill": "#666666",
+                              "content": "商品关联直播",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "nkNJP",
+                          "name": "tab4",
+                          "height": 40,
+                          "padding": [
+                            0,
+                            20
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "n8X8g",
+                              "name": "tab4Text",
+                              "fill": "#666666",
+                              "content": "商品关联达人",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "Gn81x",
+                          "name": "tab5",
+                          "height": 40,
+                          "padding": [
+                            0,
+                            20
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "uz2TH",
+                              "name": "tab5Text",
+                              "fill": "#666666",
+                              "content": "VOC消费者洞察",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "LBG7X",
+                          "name": "tab6",
+                          "height": 40,
+                          "padding": [
+                            0,
+                            20
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "dJjQV",
+                              "name": "tab6Text",
+                              "fill": "#666666",
+                              "content": "商品评论",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "xVs3h",
+                          "name": "tab7",
+                          "height": 40,
+                          "padding": [
+                            0,
+                            20
+                          ],
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "dF3uw",
+                              "name": "tab7Text",
+                              "fill": "#666666",
+                              "content": "相似商品",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "normal"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "Kqmhq",
+                      "name": "filterRow",
+                      "width": "fill_container",
+                      "height": 36,
+                      "justifyContent": "space_between",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "Tv2l6",
+                          "name": "leftFilters",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "idl37",
+                              "name": "time1",
+                              "height": 28,
+                              "padding": [
+                                0,
+                                12
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "hO2Cc",
+                                  "name": "time1Text",
+                                  "fill": "#666666",
+                                  "content": "近7天",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "DLgP3",
+                              "name": "time2",
+                              "height": 28,
+                              "fill": "#FFF0F3",
+                              "cornerRadius": 14,
+                              "padding": [
+                                0,
+                                12
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "FLVs2",
+                                  "name": "time2Text",
+                                  "fill": "#FF4D6D",
+                                  "content": "近28天",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "ceDJv",
+                              "name": "time3",
+                              "height": 28,
+                              "padding": [
+                                0,
+                                12
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "0nZrL",
+                                  "name": "time3Text",
+                                  "fill": "#666666",
+                                  "content": "近90天",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "B2uwc",
+                              "name": "time4",
+                              "height": 28,
+                              "padding": [
+                                0,
+                                12
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "nH4HG",
+                                  "name": "time4Text",
+                                  "fill": "#666666",
+                                  "content": "近180天",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "YWFxs",
+                          "name": "rightFilters",
+                          "gap": 8,
+                          "alignItems": "center",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "cthTM",
+                              "name": "dateRange",
+                              "height": 32,
+                              "fill": "#FFFFFF",
+                              "cornerRadius": 6,
+                              "gap": 8,
+                              "padding": [
+                                0,
+                                12
+                              ],
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "8r6au",
+                                  "name": "dateText",
+                                  "fill": "#333333",
+                                  "content": "2026-01-20  -  2026-02-16",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13,
+                                  "fontWeight": "normal"
+                                },
+                                {
+                                  "type": "icon_font",
+                                  "id": "94yqa",
+                                  "name": "calendarIcon",
+                                  "width": 16,
+                                  "height": 16,
+                                  "iconFontName": "calendar",
+                                  "iconFontFamily": "lucide",
+                                  "fill": "#666666"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "jgXjd",
+                      "name": "chartArea",
+                      "width": "fill_container",
+                      "height": 300,
+                      "fill": "#FAFAFA",
+                      "cornerRadius": 8,
+                      "layout": "vertical",
+                      "gap": 16,
+                      "padding": 20,
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "r863v",
+                          "name": "chartStats",
+                          "width": "fill_container",
+                          "gap": 40,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "0VAD7",
+                              "name": "stat1",
+                              "gap": 8,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "ellipse",
+                                  "id": "8VBGQ",
+                                  "name": "stat1Dot",
+                                  "fill": "#FF4D6D",
+                                  "width": 8,
+                                  "height": 8
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "3v30J",
+                                  "name": "stat1Text",
+                                  "fill": "#666666",
+                                  "content": "销量 8.37万",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "UFtVp",
+                              "name": "stat2",
+                              "gap": 8,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "ellipse",
+                                  "id": "ZS0YF",
+                                  "name": "stat2Dot",
+                                  "fill": "#3B82F6",
+                                  "width": 8,
+                                  "height": 8
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "3p95s",
+                                  "name": "stat2Text",
+                                  "fill": "#666666",
+                                  "content": "GMV $23.68万",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "EtoJk",
+                              "name": "stat3",
+                              "gap": 8,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "ellipse",
+                                  "id": "uXEoQ",
+                                  "name": "stat3Dot",
+                                  "fill": "#10B981",
+                                  "width": 8,
+                                  "height": 8
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "vGHmy",
+                                  "name": "stat3Text",
+                                  "fill": "#666666",
+                                  "content": "推广达人数 268",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "eS0uJ",
+                              "name": "stat4",
+                              "gap": 8,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "ellipse",
+                                  "id": "Wh4pH",
+                                  "name": "stat4Dot",
+                                  "fill": "#F59E0B",
+                                  "width": 8,
+                                  "height": 8
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "phFTa",
+                                  "name": "stat4Text",
+                                  "fill": "#666666",
+                                  "content": "推广视频数 8685",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "xDi1i",
+                              "name": "stat5",
+                              "gap": 8,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "ellipse",
+                                  "id": "2U4Ci",
+                                  "name": "stat5Dot",
+                                  "fill": "#8B5CF6",
+                                  "width": 8,
+                                  "height": 8
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "2d9S3",
+                                  "name": "stat5Text",
+                                  "fill": "#666666",
+                                  "content": "场均销售额 $1.87万",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 13,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "SEIJn",
+                          "name": "chartCanvas",
+                          "width": "fill_container",
+                          "height": 200,
+                          "fill": "#FFFFFF",
+                          "cornerRadius": 8,
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "AViJ7",
+                              "name": "yAxis",
+                              "width": 50,
+                              "height": "fill_container",
+                              "layout": "vertical",
+                              "padding": [
+                                10,
+                                0
+                              ],
+                              "justifyContent": "space_between",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "heBl6",
+                                  "name": "yLabel1",
+                                  "fill": "#999999",
+                                  "content": "100k",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 10,
+                                  "fontWeight": "normal"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "W11oA",
+                                  "name": "yLabel2",
+                                  "fill": "#999999",
+                                  "content": "75k",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 10,
+                                  "fontWeight": "normal"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "prfTb",
+                                  "name": "yLabel3",
+                                  "fill": "#999999",
+                                  "content": "50k",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 10,
+                                  "fontWeight": "normal"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "zbYg0",
+                                  "name": "yLabel4",
+                                  "fill": "#999999",
+                                  "content": "25k",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 10,
+                                  "fontWeight": "normal"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "V9OGN",
+                                  "name": "yLabel5",
+                                  "fill": "#999999",
+                                  "content": "0",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 10,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "9YRB0",
+                              "name": "chartPlot",
+                              "width": "fill_container",
+                              "height": "fill_container",
+                              "layout": "vertical",
+                              "padding": [
+                                10,
+                                10,
+                                30,
+                                0
+                              ],
+                              "children": [
+                                {
+                                  "type": "frame",
+                                  "id": "0yX6c",
+                                  "name": "gridLines",
+                                  "width": "fill_container",
+                                  "height": "fill_container",
+                                  "layout": "vertical",
+                                  "gap": 40,
+                                  "children": [
+                                    {
+                                      "type": "line",
+                                      "id": "zHLLp",
+                                      "name": "grid1",
+                                      "width": "fill_container",
+                                      "height": 0,
+                                      "stroke": {
+                                        "thickness": 1,
+                                        "fill": "#F0F0F0"
+                                      }
+                                    },
+                                    {
+                                      "type": "line",
+                                      "id": "H3IXE",
+                                      "name": "grid2",
+                                      "width": "fill_container",
+                                      "height": 0,
+                                      "stroke": {
+                                        "thickness": 1,
+                                        "fill": "#F0F0F0"
+                                      }
+                                    },
+                                    {
+                                      "type": "line",
+                                      "id": "Qccgd",
+                                      "name": "grid3",
+                                      "width": "fill_container",
+                                      "height": 0,
+                                      "stroke": {
+                                        "thickness": 1,
+                                        "fill": "#F0F0F0"
+                                      }
+                                    },
+                                    {
+                                      "type": "line",
+                                      "id": "vQ4Cs",
+                                      "name": "grid4",
+                                      "width": "fill_container",
+                                      "height": 0,
+                                      "stroke": {
+                                        "thickness": 1,
+                                        "fill": "#F0F0F0"
+                                      }
+                                    }
+                                  ]
+                                },
+                                {
+                                  "type": "path",
+                                  "id": "a3GK4",
+                                  "name": "dataLine",
+                                  "fill": "none",
+                                  "width": 0,
+                                  "height": 0,
+                                  "stroke": {
+                                    "thickness": 2,
+                                    "fill": "#FF4D6D"
+                                  }
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "FFPxf",
+                              "name": "xAxis",
+                              "width": "fill_container",
+                              "height": 30,
+                              "justifyContent": "space_between",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "eJQrY",
+                                  "name": "xLabel1",
+                                  "fill": "#999999",
+                                  "content": "01-20",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 10,
+                                  "fontWeight": "normal"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "pz15A",
+                                  "name": "xLabel2",
+                                  "fill": "#999999",
+                                  "content": "01-27",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 10,
+                                  "fontWeight": "normal"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "r3R5r",
+                                  "name": "xLabel3",
+                                  "fill": "#999999",
+                                  "content": "02-03",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 10,
+                                  "fontWeight": "normal"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "lXem1",
+                                  "name": "xLabel4",
+                                  "fill": "#999999",
+                                  "content": "02-10",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 10,
+                                  "fontWeight": "normal"
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "OeJYI",
+                                  "name": "xLabel5",
+                                  "fill": "#999999",
+                                  "content": "02-16",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 10,
+                                  "fontWeight": "normal"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
